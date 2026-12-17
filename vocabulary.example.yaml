@@ -1,0 +1,9 @@
+# Changes take effect on the next recording.
+hotwords:
+  - text: "Voice TSF"
+    weight: 8
+  - text: "飞书"
+    weight: 6
+
+# Only add explicit, unambiguous replacements here.
+replacements:

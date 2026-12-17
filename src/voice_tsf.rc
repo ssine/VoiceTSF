@@ -1,0 +1,3 @@
+#include "resource.h"
+
+IDI_VOICE_TSF ICON "../assets/voice-tsf.ico"

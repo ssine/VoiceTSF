@@ -1,0 +1,32 @@
+# Fill in a public Volcengine ASR credential; installer preserves existing config.
+[doubao]
+endpoint = "wss://openspeech.bytedance.com/api/v3/sauc/bigmodel_async"
+final_endpoint = "wss://openspeech.bytedance.com/api/v3/sauc/bigmodel_nostream"
+api_key = ""
+app_key = ""
+access_key = ""
+resource_id = "volc.seedasr.sauc.duration"
+enable_nonstream = true
+whole_session_final = false
+enable_itn = true
+enable_punc = true
+enable_ddc = true
+enable_history_context = true
+enable_accelerate_text = false
+accelerate_score = 0
+end_window_size_ms = 0
+vad_segment_duration_ms = 3000
+connect_timeout_ms = 10000
+send_timeout_ms = 10000
+receive_timeout_ms = 30000
+final_timeout_ms = 20000
+max_audio_queue_ms = 10000
+max_whole_session_seconds = 300
+boosting_table_id = ""
+boosting_table_name = ""
+correct_table_id = ""
+correct_table_name = ""
+
+[vocabulary]
+file = "vocabulary.yaml"
+corrections_file = "corrections.jsonl"

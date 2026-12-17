@@ -1,0 +1,68 @@
+{
+  "source": "src/",
+  "captured": "2026-10-18",
+  "stage": "v2, before optional build/capability queries and safe-unload changes",
+  "fixture_change": "protocol.h requires isolated pipes. dll_main.cpp uses the MSVC-compatible export macro from dll_exports.h.",
+  "files": [
+    {
+      "path": "display_attribute.cpp",
+      "captured_sha256": "d55f00d9969b6f8f3cd47ffb32c08227488444dfc3d63fb416482d39fc18ebec",
+      "fixture_sha256": "d55f00d9969b6f8f3cd47ffb32c08227488444dfc3d63fb416482d39fc18ebec"
+    },
+    {
+      "path": "display_attribute.h",
+      "captured_sha256": "73ca89d883af8c317528a602d1e68de76a2e9dcaacbedb69719c5a36e954941a",
+      "fixture_sha256": "73ca89d883af8c317528a602d1e68de76a2e9dcaacbedb69719c5a36e954941a"
+    },
+    {
+      "path": "dll_main.cpp",
+      "captured_sha256": "866112a1f9db326e3352858b89465d1fd6ff69cd7443d2d93b8b0dfb16c81f49",
+      "fixture_sha256": "3ac8473254f061f9594cd4760bb4d792848ebdd88a73d51e7a9c845e337df2a6"
+    },
+    {
+      "path": "guids.h",
+      "captured_sha256": "29f8104ed7738ffa129b8f397c3101bc93e6372146ec564ab9c9bbf16d28545e",
+      "fixture_sha256": "29f8104ed7738ffa129b8f397c3101bc93e6372146ec564ab9c9bbf16d28545e"
+    },
+    {
+      "path": "module.h",
+      "captured_sha256": "18300e3261c92c6ac2d0a1cfe47f198dc5fefb1fdd606866c615ffa81ccae4d7",
+      "fixture_sha256": "18300e3261c92c6ac2d0a1cfe47f198dc5fefb1fdd606866c615ffa81ccae4d7"
+    },
+    {
+      "path": "msctf_compat.h",
+      "captured_sha256": "303931d16c40cc6786966759f42bc13429ecd3acf9dc8e5de69259341e7af775",
+      "fixture_sha256": "303931d16c40cc6786966759f42bc13429ecd3acf9dc8e5de69259341e7af775"
+    },
+    {
+      "path": "pipe_io.h",
+      "captured_sha256": "1d6adfd3cbb680e2321c43442d8fd31e8d8722de5d8a727a3fdb2c57efaa7814",
+      "fixture_sha256": "1d6adfd3cbb680e2321c43442d8fd31e8d8722de5d8a727a3fdb2c57efaa7814"
+    },
+    {
+      "path": "protocol.h",
+      "captured_sha256": "c24aac58a15cfa09bf4c812ee09bb27fe82ee9e8b11806da90d56fd897761cd0",
+      "fixture_sha256": "235d80937e9c0b27963085d5f65e740c7007989e182d7d28e47d324585f098f5"
+    },
+    {
+      "path": "registration.cpp",
+      "captured_sha256": "85d5c1c0e0b571437978d9a132d7bada12b88611169b73341a426e47a8d18825",
+      "fixture_sha256": "85d5c1c0e0b571437978d9a132d7bada12b88611169b73341a426e47a8d18825"
+    },
+    {
+      "path": "registration.h",
+      "captured_sha256": "826473350bd735b321daf9d2e05401f405da3863a009dafcb5bdc2380eaee3bc",
+      "fixture_sha256": "826473350bd735b321daf9d2e05401f405da3863a009dafcb5bdc2380eaee3bc"
+    },
+    {
+      "path": "text_service.cpp",
+      "captured_sha256": "57f2881a81718d27a3b8cac020481feb13302ea020fb08daf7ce0021a464f785",
+      "fixture_sha256": "57f2881a81718d27a3b8cac020481feb13302ea020fb08daf7ce0021a464f785"
+    },
+    {
+      "path": "text_service.h",
+      "captured_sha256": "07cdbe5679f6cc33e295720f2b6ae46e10e29a2ea1f405bad744d774790f88ca",
+      "fixture_sha256": "07cdbe5679f6cc33e295720f2b6ae46e10e29a2ea1f405bad744d774790f88ca"
+    }
+  ]
+}

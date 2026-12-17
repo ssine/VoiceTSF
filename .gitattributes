@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ico binary
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+# Keep original third-party license text and byte-verified legacy fixtures.
+licenses/*.txt -whitespace
+tests/fixtures/legacy_v2/*.h -whitespace
+tests/fixtures/legacy_v2/*.cpp -whitespace
